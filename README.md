@@ -38,6 +38,11 @@
 
 ## Mod list
 
+<details>
+<summary>Click to expand</summary>
+
+Your hidden content goes here.
+
 - [Refixed Original Timecycle](https://libertycity.net/files/gta-san-andreas/238192-24h-refixed-original-timecycle.html)
 - [Advanced Nitro System](https://libertycity.net/files/gta-san-andreas/221020-advanced-nitro-system.html)
 - [Anim Fix + New Car Anim + Stories Sprinting](https://libertycity.net/files/gta-san-andreas/222557-animation-fix-new-car-anim-lcs-vcs-sprinting.html)
@@ -136,6 +141,8 @@
 - [Widescreen Fix](https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/gtasa)
 - [Wind Farm](https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/)
 - [Windowed Mode](https://github.com/ThirteenAG/III.VC.SA.WindowedMode)
+
+</details>
 
 ## Installation instructions
 
