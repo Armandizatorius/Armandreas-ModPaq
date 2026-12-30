@@ -40,8 +40,7 @@
 
 <details>
 <summary>Click to expand</summary>
-
-
+---
 - [Refixed Original Timecycle](https://libertycity.net/files/gta-san-andreas/238192-24h-refixed-original-timecycle.html)
 - [Advanced Nitro System](https://libertycity.net/files/gta-san-andreas/221020-advanced-nitro-system.html)
 - [Anim Fix + New Car Anim + Stories Sprinting](https://libertycity.net/files/gta-san-andreas/222557-animation-fix-new-car-anim-lcs-vcs-sprinting.html)
