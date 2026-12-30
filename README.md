@@ -26,7 +26,7 @@
 
 *Ever since I was introduced to GTA:SA by my cousin in 2017, I was hooked. This game allowed me to do so much stuff; I was blown away. There was no such game at that time that did all of that, at least not in my eyes. Over the years, though, I forgot about GTA:SA. I started playing other games. However, in 2023, while scrolling through YouTube, I found out that a definitive version of GTA:SA had been developed. I was so stoked, and I was so ready to buy it! I watched some gameplay and uhh... yeah. The game was not how I expected it to be. Low-quality AI textures, generic lighting, weird character models, countless bugs. Yeah, I wasn't wanting to play that. So I started learning how to mod the game. I watched a variety of YouTube videos on how to do it. Then, I finally bought the original GTA:SA on Steam. I got to work. I made a few small mod packs over the years and beat the game twice; however, I wanted to do something bigger. With inspiration from a lot of great people, I achieved it: I curated my first proper mod pack. Now, I want to share it with the community.*
 
-# NOTE: In order to prevent difficulties, please read the instructions!
+# NOTE: In order to prevent difficulties, please read the installation instructions!
 
 ## Requirements
 
@@ -136,3 +136,13 @@
 - [Widescreen Fix](https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/gtasa)
 - [Wind Farm](https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/)
 - [Windowed Mode](https://github.com/ThirteenAG/III.VC.SA.WindowedMode)
+
+## Installation instructions
+
+**1.** *Download the mod pack using the link below;*
+
+**2.** *Preferably use 7Zip or Winrar to drag n' drop the mod pack into your clean 1.0 GTA:SA;*
+
+**3.** *Download -[Rosa Project Evolved](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/) (Lower Resolution);**
+
+**4.** *Drag n' drop the Rosa Project Evolved folder using 7Zip or Winrar into the "modloader" folder of the game's directory.*
