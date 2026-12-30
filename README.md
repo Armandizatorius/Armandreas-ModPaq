@@ -1,4 +1,4 @@
-<img width="2048" height="1024" alt="image" src="https://github.com/user-attachments/assets/783607bf-6f72-4a15-85dd-04398d98669b" />
+<img width="2048" height="1024" alt="Untitled" src="https://github.com/user-attachments/assets/b55a0fc6-6c3b-493b-9d99-bbe3bb239473" />
 
 ## Thank you PoopooLaCaca, Retro Revised team and SanVive team for the inspiration ❤️
 
