@@ -146,7 +146,7 @@
 
 **1.** *Download the* **mod pack** *using the link below;*
 
-**2.** *Preferably use 7Zip or Winrar to drag n' drop the* **mod pack** *into your clean* **1.0 GTA:SA**;*
+**2.** *Preferably use 7Zip or Winrar to drag n' drop the* **mod pack** *into your clean* **1.0 GTA:SA**;
 
 **3.** *Download* **[Rosa Project Evolved](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/)** *(Lower Resolution);*
 
