@@ -146,3 +146,13 @@
 **3.** *Download* **[Rosa Project Evolved](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/)** *(Lower Resolution);*
 
 **4.** *Drag n' drop the* **Rosa Project Evolved folder** *using 7Zip or Winrar into the* **modloader** *folder of the game's directory.*
+
+## The mod pack
+
+Download the mod pack here:
+
+
+## A few more notes
+
+I'll update this along the way. Right now the game is pretty stable, I've played through the game a bit and it hasn't crashed for me. Of course, I'll try to complete this game 100%.
+My main goal is to update existing mods, and be able to finish the game 100% with these mods installed. Enjoy!
