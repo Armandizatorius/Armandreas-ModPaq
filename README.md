@@ -32,7 +32,7 @@
 
 **1.** *Grand Theft Auto: San Andreas 1.0;*
 
-**2.** *A PC that can handle a modded version of this game;*
+**2.** *A PC that can handle a pretty heavily modded version of this game;*
 
 **3.** *This mod pack lol*
 
