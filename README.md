@@ -18,7 +18,7 @@
 - [CrashInfo](https://www.mixmods.com.br/2022/09/crashinfo/)
 - [Deferred but Forward SkyGFX](https://www.patreon.com/stephitl/posts/deferred-but-174315676)
 - [Definitive Camera](https://libertycity.net/files/gta-san-andreas/250083-definitive-camera.html)
-- ecg-mipmapped-particletxd — *Taken from “Deferred but Forward SKYGFX download.*
+- ecg-mipmapped-particletxd — *Taken from “Deferred but Forward SkyGFX download.*
 - [Enterable Hidden Interiors Repatched](https://libertycity.net/files/222241-enterable-hidden-interiors-repatched.html)
 - [Faster Clothes Change](https://libertycity.net/files/gta-san-andreas/236673-faster-clothes-change-revised.html)
 - [Absolute Artwork](https://libertycity.net/files/gta-san-andreas/231820-absolute-artwork.html)
