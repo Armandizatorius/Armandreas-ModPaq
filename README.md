@@ -1,4 +1,6 @@
 # Armandreas ModPaq
+
+### Thank you PoopooLaCaca, Retro Revised team and SanVive team for the inspiration ❤️
 ### My Quick Story
 *Ever since I was introduced to GTA:SA by my cousin in 2017, I was hooked. This game allowed me to do so much stuff; I was blown away. There was no such game at that time that did all of that, at least not in my eyes. Over the years, though, I forgot about GTA:SA. I started playing other games. However, in 2023, while scrolling through YouTube, I found out that a definitive version of GTA:SA had been developed. I was so stoked, and I was so ready to buy it! I watched some gameplay and uhh... yeah. The game was not how I expected it to be. Low-quality AI textures, generic lighting, weird character models, countless bugs. Yeah, I wasn't wanting to play that. So I started learning how to mod the game. I watched a variety of YouTube videos on how to do it. Then, I finally bought the original GTA:SA on Steam. I got to work. I made a few small modpacks over the years and beat the game twice; however, I wanted to do something bigger. With inspiration from a lot of great people, I achieved it: I curated my first proper mod pack. Now, I want to share it with the community.*
 
