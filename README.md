@@ -145,4 +145,4 @@
 
 **3.** *Download* **[Rosa Project Evolved](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/)** *(Lower Resolution);*
 
-**4.** *Drag n' drop the* **Rosa Project Evolved folder** using 7Zip or Winrar into the* **modloader** *folder of the game's directory.*
+**4.** *Drag n' drop the* **Rosa Project Evolved folder** *using 7Zip or Winrar into the* **modloader** *folder of the game's directory.*
