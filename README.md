@@ -1,4 +1,4 @@
-# Armandreas-ModPaq
+# Armandreas ModPaq
 
 - [Refixed Original Timecycle](https://libertycity.net/files/gta-san-andreas/238192-24h-refixed-original-timecycle.html)
 - [Advanced Nitro System](https://libertycity.net/files/gta-san-andreas/221020-advanced-nitro-system.html)
