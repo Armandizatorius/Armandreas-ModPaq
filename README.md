@@ -34,7 +34,7 @@
 
 **2.** *A PC that can handle a pretty heavily modded version of this game;*
 
-**3.** *This mod pack lol*
+**3.** *About 15 GB of free storage space*
 
 ## Mod list
 
