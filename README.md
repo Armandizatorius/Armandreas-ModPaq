@@ -70,6 +70,7 @@
 - [GInput](https://silentsblog.com/mods/gta-sa/#ginput)
 - [Ginput Control Scheme 2 Sniper fix](https://transfer.it/t/T2XKMqkCjBgR) — *Taken from Beyonder’s Modpack “Better Than Definitive” download.*
 - [GPS Redux](https://libertycity.net/files/gta-san-andreas/199391-sa-gps-redux-1.4.html)
+- [RepairGTA](https://www.mixmods.com.br/2022/10/repair-gta/)
 - [HeliFix](https://libertycity.net/files/gta-san-andreas/164540-helifix-pilots-in-helicopters.html)
 - [Illuminated Vinewood Sign](https://www.mixmods.com.br/2021/10/illuminated-vinewood-sign-pla)
 - [Improved Surface Physics](https://libertycity.net/files/gta-san-andreas/165377-improved-surface-physics.html)
@@ -154,7 +155,7 @@
 ## The mod pack
 
 Download the mod pack here:
-
+-[ArmanDreas Mod Paq](https://mega.nz/file/oBEVnSbZ#QLS0UZ2BPM4SWNWpRQIBo5I5hlPlFxYArhqiBYDO9Pw)
 
 ## A few more notes
 
