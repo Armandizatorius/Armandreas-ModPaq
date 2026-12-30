@@ -16,8 +16,6 @@
 
 **3.** *This mod pack lol*
 
-Alright brosquitos let's get to the actual mod list
-
 ## Mod list
 
 - [Refixed Original Timecycle](https://libertycity.net/files/gta-san-andreas/238192-24h-refixed-original-timecycle.html)
