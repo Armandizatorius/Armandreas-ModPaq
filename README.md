@@ -158,7 +158,7 @@
 ## The mod pack
 
 Download the mod pack here:
-## [ArmanDreas Mod Paq](https://mega.nz/file/oBEVnSbZ#QLS0UZ2BPM4SWNWpRQIBo5I5hlPlFxYArhqiBYDO9Pw](https://mega.nz/file/VUkRkSDa#InGPn_v-fbZDdNfNeHgDSXzOmI4HnyiSe1iDY2Cf3Dw)
+## [ArmanDreas Mod Paq](https://mega.nz/file/VUkRkSDa#InGPn_v-fbZDdNfNeHgDSXzOmI4HnyiSe1iDY2Cf3Dw)
 
 ## Tweaking and personalising the mod pack
 **1.** *If you want to be able to be able change camera view, go to the* **modloader** *folder of the game root, open* **DefinitiveCamera**, *open* **DefinitiveCamera.ini**, *then disable change the* **enabled** *parametres of* **[DisableOnFootCameras]** and **[DisableVehicleCameras]** *to* **0**.
