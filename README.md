@@ -146,6 +146,10 @@
 
 </details>
 
+## Optional mods
+**1.** *[Hair & Chain Physics](https://libertycity.net/files/gta-san-andreas/250132-hair-chain-physics.html)
+*I personally use it, I might include it in the pack later on*
+
 ## Installation instructions
 
 **1.** *Download the* **mod pack** *using the link below;*
