@@ -38,107 +38,111 @@
 
 ## Mod list
 
+
 <details>
 <summary>Click to expand</summary>
-[Refixed Original Timecycle](https://libertycity.net/files/gta-san-andreas/238192-24h-refixed-original-timecycle.html)
-[Advanced Nitro System](https://libertycity.net/files/gta-san-andreas/221020-advanced-nitro-system.html)
-[Anim Fix + New Car Anim + Stories Sprinting](https://libertycity.net/files/gta-san-andreas/222557-animation-fix-new-car-anim-lcs-vcs-sprinting.html)
-[Authentic Peds Vary](https://libertycity.net/files/gta-san-andreas/241335-authentic-peds-vary-for-pedfuncs.html)
-[Atmosphere Interface Pack](https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/)
-[Bike Flip Unleashed](https://libertycity.net/files/gta-san-andreas/243917-bike-flip-unleashed.html)
-[Birds](https://libertycity.net/files/gta-san-andreas/235650-birds.html)
-[Blood on High Falls](https://libertycity.net/files/gta-san-andreas/243760-blood-on-high-falls.html)
-[Body Stats Fix in Interiors](https://libertycity.net/files/gta-san-andreas/177334-body-stats-fix-in-interiors.html)
-[Busy Pedestrians (Peds Event Project)](https://libertycity.net/files/gta-san-andreas/199982-busy-pedestrians-peds-events-project.html)
-[Character Redesigns](https://modsfire.com/JDGIrCH6vmO329M)
-[Authentic Clothing Pack v2](https://sharemods.com/0udlwk6nwdqm/AuthenticClothingPackV2.zip.html)
-[Commercial Mod](https://libertycity.net/files/gta-san-andreas/209878-commercial-mod.html)
-[Cops Bulletproof](https://libertycity.net/files/gta-san-andreas/201351-cops-bulletproof.html)
-[Cops DriveBy](https://libertycity.net/files/gta-san-andreas/120904-cops-driveby-police-shoot-from-cars.html)
-[CrashInfo](https://www.mixmods.com.br/2022/09/crashinfo/)
-[Deferred but Forward SkyGFX](https://www.patreon.com/stephitl/posts/deferred-but-174315676)
-[Definitive Camera](https://libertycity.net/files/gta-san-andreas/250083-definitive-camera.html)
-ecg-mipmapped-particletxd — *Taken from “Deferred but Forward SkyGFX download.*
-[Enterable Hidden Interiors Repatched](https://libertycity.net/files/222241-enterable-hidden-interiors-repatched.html)
-[Faster Clothes Change](https://libertycity.net/files/gta-san-andreas/236673-faster-clothes-change-revised.html)
-[fastman92 limit adjuster](https://www.fastman92.com/fastman92-limit-adjuster/)
-[Absolute Artwork](https://libertycity.net/files/gta-san-andreas/231820-absolute-artwork.html)
-[Formal 2K Grass Textures](https://www.mixmods.com.br/2018/12/formal-2k-grass-textures-grama-hd/)
-[Framerate Vigilante](https://www.mixmods.com.br/2022/08/iii-vc-sa-framerate-vigilante/)
-[Friendly Triads And Los Aztecas Fix](https://libertycity.net/files/gta-san-andreas/160584-friendly-triads-and-fixed-los-aztecas-gang.html)
-[Frnchise Remastered Weapon Sounds](https://libertycity.net/files/gta-san-andreas/246152-frnchise-remastered-weapon-sounds.html)
-[GInput](https://silentsblog.com/mods/gta-sa/#ginput)
-[Ginput Control Scheme 2 Sniper fix](https://transfer.it/t/T2XKMqkCjBgR) — *Taken from Beyonder’s Modpack “Better Than Definitive” download.*
-[GPS Redux](https://libertycity.net/files/gta-san-andreas/199391-sa-gps-redux-1.4.html)
-[RepairGTA](https://www.mixmods.com.br/2022/10/repair-gta/)
-[HeliFix](https://libertycity.net/files/gta-san-andreas/164540-helifix-pilots-in-helicopters.html)
-[Illuminated Vinewood Sign](https://www.mixmods.com.br/2021/10/illuminated-vinewood-sign-pla)
-[Improved Surface Physics](https://libertycity.net/files/gta-san-andreas/165377-improved-surface-physics.html)
-[ImprovedMove](https://www.mixmods.com.br/2021/08/improvedmove/)
-[Izzy’s Lively Vehicle Physics](https://www.nexusmods.com/gtasanandreas/mods/3195)
-[Lighthouse & Pyramid Fix](https://www.mixmods.com.br/2020/01/lighthouse-pyramid-fix-farol-e-piramide-com-luz/)
-[Live Traffic Audio](https://www.patreon.com/cw/peter_99)
-[LS District Sign Project](https://sharemods.com/l3bakl8hfohf/LS_District_Sign_Project.zip.html)
-[LS Lit Church](https://www.mixmods.com.br/2022/03/ls-lit-church-igreja-com-luzes-acesas/)
-[Manual DriveBy Refixed](https://libertycity.net/files/gta-san-andreas/213857-manual-driveby-refixed.html)
-[Missing Lampposts Fix](https://www.mixmods.com.br/2022/04/missing-lampposts-fix-more-light-posts/)
-[MixSets](https://www.mixmods.com.br/2022/03/sa-mixsets/)
-[More Radar Icons](https://libertycity.net/files/gta-san-andreas/218226-more-radar-icons.html)
-[Upscaled Movies + Introductions](https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/)
-[Open Limit Adjuster](https://github.com/GTAmodding/III.VC.SA.LimitAdjuster/releases)
-[Original HQ Palms](https://www.mixmods.com.br/2021/03/savc-original-hq-palms-palmeiras-remasterizadas/)
-[Original Radio Extended](https://www.mixmods.com.br/2024/08/original-radio-extended/)
-[PCKeyIcons](https://transfer.it/t/T2XKMqkCjBgR) — *Taken from Beyonder’s Modpack “Better Than Definitive” download.*
-[Ped Fire Fix](https://www.mixmods.com.br/2018/10/ped-fire-fix-v1-1-corrigir-pedestres-pegando-fogo/)
-[PedFuncs](https://www.mixmods.com.br/2022/07/pedfuncs/)
-[PortableGTA](https://www.mixmods.com.br/2021/06/iii-vc-sa-portablegta-change-saves-folder-mudar-pasta-user-files/)
-[Proper Fixes](https://www.mixmods.com.br/2026/06/sa-proper-fixes/)
-[Proper Ragdoll](https://www.mixmods.com.br/2026/12/iiivcsa-proper-ragdoll-physics/)
-[Proper Streaming](https://www.mixmods.com.br/2026/12/proper-streaming/)
-[Proper Vehicle Damage](https://www.mixmods.com.br/2026/12/iii-vc-sa-proper-vehicle-damage/)
-[Rats by the Garbage Bin](https://libertycity.net/files/gta-san-andreas/225463-rats-by-the-garbage-bin.html)
-[Real Traffic Fix](https://www.mixmods.com.br/2022/04/real-traffic-fix/)
-[Realistic Beach](https://www.mixmods.com.br/2020/03/praia-realista-v2-6/)
-[Realistic Population](https://www.mixmods.com.br/2021/11/sa-sade-realistic-population-more-peds-popcycle-dat/)
-[re:LIT](https://libertycity.net/files/gta-san-andreas/202738-relit-san-andreas.html)
-[ReloadSA](https://libertycity.net/files/gta-san-andreas/242237-reloadsa.html)
-[Rosa Project Evolved](https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/)
-[Trash Like in GTA 4](https://libertycity.net/files/gta-san-andreas/202872-trash-like-in-gta-4.html)
-[RZL Trainer](https://libertycity.net/files/gta-san-andreas/222412-rzl-trainer-v5-0-1-cheat-menu.html)
-[S.A.R.S](https://libertycity.net/files/gta-san-andreas/224501-s.a.r.s-remastered-sfx.html)
-[SA Styled Speedometer](https://libertycity.net/files/gta-san-andreas/220739-sa-styled-speedometer.html)
-[SADE Big Ear Telescope to SA](https://www.mixmods.com.br/2022/09/sa-sade-big-ear-telescope-meshsmooth-hd/)
-[Santa Maria Pier Extended](https://www.mixmods.com.br/2022/12/sa-santa-maria-pier-extended/)
-SanVive Memory Fix — *Taken from “Busy Pedestrians (Peds Event Project)” download.*
-[SCRLog](https://www.mixmods.com.br/2020/10/iii-vc-sa-scrlog-2020-3-descobrir-crash-em-mod-cleo/)
-[Show Only Necessary Hud](https://www.mixmods.com.br/2020/05/show-only-necessary-hud-mostrar-somente-o-necessario/)
-[SilentPatch](https://silentsblog.com/mods/gta-sa/#silentpatch)
-[SkyGrad](https://github.com/GTAmodding/skygrad)
-[SleekBlood](https://libertycity.net/files/gta-san-andreas/248611-sleekblood.html)
-[SleekConfig](https://libertycity.net/files/gta-san-andreas/244634-sleekconfig.html)
-[SleekMovement](https://www.nexusmods.com/gtasanandreas/mods/3128?tab=description)
-[Smart Health Regeneration](https://libertycity.net/files/gta-san-andreas/235058-smart-health-regeneration.html)
-[Soundize](https://www.mixmods.com.br/2026/06/soundize/)
-Soundize Ambient Sounds — *Taken from “Soundize” download.*
-[Spread Fix](https://www.mixmods.com.br/2018/01/spread-fix-corrigir-espalhamento-dos-tiros/)
-[Sprint Everywhere](https://www.mixmods.com.br/2022/02/sa-sprint-everywhere-correr-em-interiores/)
-[LCS/VCS Font](https://libertycity.net/files/gta-san-andreas/238528-lcsvcs-font.html)
-[Weapon Display on Player](https://libertycity.net/files/gta-san-andreas/205283-weapon-display-on-player.html)
-[Tram77](https://libertycity.net/files/gta-san-andreas/235843-tram77-clever-tram-in-sf.html)
-[TrueMenu](https://libertycity.net/files/gta-san-andreas/247384-truemenu-a-modern-sa-menu.html)
-[Ultimate Dual Wielding](https://libertycity.net/files/gta-san-andreas/243916-ultimate-dual-wielding.html)
-[Weapon Change Anim](https://libertycity.net/files/gta-san-andreas/228692-weapon-change-anim-fixed.html)
-[Weapon Details](https://libertycity.net/files/gta-san-andreas/200595-weapon-details.html)
-[Weapon Icons TXD](https://www.mixmods.com.br/2022/02/sa-weapon-icons-txd/)
-[Urbanize](https://www.mixmods.com.br/2026/02/urbanize/)
-[Void Radio Wheel](https://libertycity.net/files/gta-san-andreas/212112-void-radio-wheel.html)
-[Void Weapon Wheel](https://libertycity.net/files/gta-san-andreas/211490-void-weapon-wheel.html)
-[Nadalao Weapon Icons](https://www.mixmods.com.br/2022/02/icones-de-armas-fieis-desenhos-corrigidos/)
-[Weapon Reanimation](https://libertycity.net/files/gta-san-andreas/217003-weapon-reanimation.html)
-[Welcome Las Venturas Sign Remastered Final](https://www.gtainside.com/sanandreas/mods/modifications/119340-welcome-las-venturas-sign-remastered-final)
-[Widescreen Fix](https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/gtasa)
-[Wind Farm](https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/)
-[Windowed Mode](https://github.com/ThirteenAG/III.VC.SA.WindowedMode)
+
+<ul>
+<li><a href="https://libertycity.net/files/gta-san-andreas/238192-24h-refixed-original-timecycle.html">Refixed Original Timecycle</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/221020-advanced-nitro-system.html">Advanced Nitro System</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/222557-animation-fix-new-car-anim-lcs-vcs-sprinting.html">Anim Fix + New Car Anim + Stories Sprinting</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/241335-authentic-peds-vary-for-pedfuncs.html">Authentic Peds Vary</a></li>
+<li><a href="https://www.mixmods.com.br/2021/01/atmosphere-interface-pack-interface-hd/">Atmosphere Interface Pack</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/243917-bike-flip-unleashed.html">Bike Flip Unleashed</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/235650-birds.html">Birds</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/243760-blood-on-high-falls.html">Blood on High Falls</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/177334-body-stats-fix-in-interiors.html">Body Stats Fix in Interiors</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/199982-busy-pedestrians-peds-events-project.html">Busy Pedestrians (Peds Event Project)</a></li>
+<li><a href="https://modsfire.com/JDGIrCH6vmO329M">Character Redesigns</a></li>
+<li><a href="https://sharemods.com/0udlwk6nwdqm/AuthenticClothingPackV2.zip.html">Authentic Clothing Pack v2</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/209878-commercial-mod.html">Commercial Mod</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/201351-cops-bulletproof.html">Cops Bulletproof</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/120904-cops-driveby-police-shoot-from-cars.html">Cops DriveBy</a></li>
+<li><a href="https://www.mixmods.com.br/2022/09/crashinfo/">CrashInfo</a></li>
+<li><a href="https://www.patreon.com/stephitl/posts/deferred-but-174315676">Deferred but Forward SkyGFX</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/250083-definitive-camera.html">Definitive Camera</a></li>
+<li>ecg-mipmapped-particletxd — <em>Taken from "Deferred but Forward SkyGFX" download.</em></li>
+<li><a href="https://libertycity.net/files/222241-enterable-hidden-interiors-repatched.html">Enterable Hidden Interiors Repatched</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/236673-faster-clothes-change-revised.html">Faster Clothes Change</a></li>
+<li><a href="https://www.fastman92.com/fastman92-limit-adjuster/">fastman92 limit adjuster</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/231820-absolute-artwork.html">Absolute Artwork</a></li>
+<li><a href="https://www.mixmods.com.br/2018/12/formal-2k-grass-textures-grama-hd/">Formal 2K Grass Textures</a></li>
+<li><a href="https://www.mixmods.com.br/2022/08/iii-vc-sa-framerate-vigilante/">Framerate Vigilante</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/160584-friendly-triads-and-fixed-los-aztecas-gang.html">Friendly Triads And Los Aztecas Fix</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/246152-frnchise-remastered-weapon-sounds.html">Frnchise Remastered Weapon Sounds</a></li>
+<li><a href="https://silentsblog.com/mods/gta-sa/#ginput">GInput</a></li>
+<li><a href="https://transfer.it/t/T2XKMqkCjBgR">Ginput Control Scheme 2 Sniper fix</a> — <em>Taken from Beyonder's Modpack "Better Than Definitive" download.</em></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/199391-sa-gps-redux-1.4.html">GPS Redux</a></li>
+<li><a href="https://www.mixmods.com.br/2022/10/repair-gta/">RepairGTA</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/164540-helifix-pilots-in-helicopters.html">HeliFix</a></li>
+<li><a href="https://www.mixmods.com.br/2021/10/illuminated-vinewood-sign-pla">Illuminated Vinewood Sign</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/165377-improved-surface-physics.html">Improved Surface Physics</a></li>
+<li><a href="https://www.mixmods.com.br/2021/08/improvedmove/">ImprovedMove</a></li>
+<li><a href="https://www.nexusmods.com/gtasanandreas/mods/3195">Izzy's Lively Vehicle Physics</a></li>
+<li><a href="https://www.mixmods.com.br/2020/01/lighthouse-pyramid-fix-farol-e-piramide-com-luz/">Lighthouse &amp; Pyramid Fix</a></li>
+<li><a href="https://www.patreon.com/cw/peter_99">Live Traffic Audio</a></li>
+<li><a href="https://sharemods.com/l3bakl8hfohf/LS_District_Sign_Project.zip.html">LS District Sign Project</a></li>
+<li><a href="https://www.mixmods.com.br/2022/03/ls-lit-church-igreja-com-luzes-acesas/">LS Lit Church</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/213857-manual-driveby-refixed.html">Manual DriveBy Refixed</a></li>
+<li><a href="https://www.mixmods.com.br/2022/04/missing-lampposts-fix-more-light-posts/">Missing Lampposts Fix</a></li>
+<li><a href="https://www.mixmods.com.br/2022/03/sa-mixsets/">MixSets</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/218226-more-radar-icons.html">More Radar Icons</a></li>
+<li><a href="https://www.mixmods.com.br/2020/11/gta-sa-hd-movies-folder-intro-em-hd/">Upscaled Movies + Introductions</a></li>
+<li><a href="https://github.com/GTAmodding/III.VC.SA.LimitAdjuster/releases">Open Limit Adjuster</a></li>
+<li><a href="https://www.mixmods.com.br/2021/03/savc-original-hq-palms-palmeiras-remasterizadas/">Original HQ Palms</a></li>
+<li><a href="https://www.mixmods.com.br/2024/08/original-radio-extended/">Original Radio Extended</a></li>
+<li><a href="https://transfer.it/t/T2XKMqkCjBgR">PCKeyIcons</a> — <em>Taken from Beyonder's Modpack "Better Than Definitive" download.</em></li>
+<li><a href="https://www.mixmods.com.br/2018/10/ped-fire-fix-v1-1-corrigir-pedestres-pegando-fogo/">Ped Fire Fix</a></li>
+<li><a href="https://www.mixmods.com.br/2022/07/pedfuncs/">PedFuncs</a></li>
+<li><a href="https://www.mixmods.com.br/2021/06/iii-vc-sa-portablegta-change-saves-folder-mudar-pasta-user-files/">PortableGTA</a></li>
+<li><a href="https://www.mixmods.com.br/2026/06/sa-proper-fixes/">Proper Fixes</a></li>
+<li><a href="https://www.mixmods.com.br/2026/12/iiivcsa-proper-ragdoll-physics/">Proper Ragdoll</a></li>
+<li><a href="https://www.mixmods.com.br/2026/12/proper-streaming/">Proper Streaming</a></li>
+<li><a href="https://www.mixmods.com.br/2026/12/iii-vc-sa-proper-vehicle-damage/">Proper Vehicle Damage</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/225463-rats-by-the-garbage-bin.html">Rats by the Garbage Bin</a></li>
+<li><a href="https://www.mixmods.com.br/2022/04/real-traffic-fix/">Real Traffic Fix</a></li>
+<li><a href="https://www.mixmods.com.br/2020/03/praia-realista-v2-6/">Realistic Beach</a></li>
+<li><a href="https://www.mixmods.com.br/2021/11/sa-sade-realistic-population-more-peds-popcycle-dat/">Realistic Population</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/202738-relit-san-andreas.html">re:LIT</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/242237-reloadsa.html">ReloadSA</a></li>
+<li><a href="https://www.mixmods.com.br/2023/07/rosa-project-evolved-remaster-texturas-hd/">Rosa Project Evolved</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/202872-trash-like-in-gta-4.html">Trash Like in GTA 4</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/222412-rzl-trainer-v5-0-1-cheat-menu.html">RZL Trainer</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/224501-s.a.r.s-remastered-sfx.html">S.A.R.S</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/220739-sa-styled-speedometer.html">SA Styled Speedometer</a></li>
+<li><a href="https://www.mixmods.com.br/2022/09/sa-sade-big-ear-telescope-meshsmooth-hd/">SADE Big Ear Telescope to SA</a></li>
+<li><a href="https://www.mixmods.com.br/2022/12/sa-santa-maria-pier-extended/">Santa Maria Pier Extended</a></li>
+<li>SanVive Memory Fix — <em>Taken from "Busy Pedestrians (Peds Event Project)" download.</em></li>
+<li><a href="https://www.mixmods.com.br/2020/10/iii-vc-sa-scrlog-2020-3-descobrir-crash-em-mod-cleo/">SCRLog</a></li>
+<li><a href="https://www.mixmods.com.br/2020/05/show-only-necessary-hud-mostrar-somente-o-necessario/">Show Only Necessary Hud</a></li>
+<li><a href="https://silentsblog.com/mods/gta-sa/#silentpatch">SilentPatch</a></li>
+<li><a href="https://github.com/GTAmodding/skygrad">SkyGrad</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/248611-sleekblood.html">SleekBlood</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/244634-sleekconfig.html">SleekConfig</a></li>
+<li><a href="https://www.nexusmods.com/gtasanandreas/mods/3128?tab=description">SleekMovement</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/235058-smart-health-regeneration.html">Smart Health Regeneration</a></li>
+<li><a href="https://www.mixmods.com.br/2026/06/soundize/">Soundize</a></li>
+<li>Soundize Ambient Sounds — <em>Taken from "Soundize" download.</em></li>
+<li><a href="https://www.mixmods.com.br/2018/01/spread-fix-corrigir-espalhamento-dos-tiros/">Spread Fix</a></li>
+<li><a href="https://www.mixmods.com.br/2022/02/sa-sprint-everywhere-correr-em-interiores/">Sprint Everywhere</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/238528-lcsvcs-font.html">LCS/VCS Font</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/205283-weapon-display-on-player.html">Weapon Display on Player</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/235843-tram77-clever-tram-in-sf.html">Tram77</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/247384-truemenu-a-modern-sa-menu.html">TrueMenu</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/243916-ultimate-dual-wielding.html">Ultimate Dual Wielding</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/228692-weapon-change-anim-fixed.html">Weapon Change Anim</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/200595-weapon-details.html">Weapon Details</a></li>
+<li><a href="https://www.mixmods.com.br/2022/02/sa-weapon-icons-txd/">Weapon Icons TXD</a></li>
+<li><a href="https://www.mixmods.com.br/2026/02/urbanize/">Urbanize</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/212112-void-radio-wheel.html">Void Radio Wheel</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/211490-void-weapon-wheel.html">Void Weapon Wheel</a></li>
+<li><a href="https://www.mixmods.com.br/2022/02/icones-de-armas-fieis-desenhos-corrigidos/">Nadalao Weapon Icons</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/217003-weapon-reanimation.html">Weapon Reanimation</a></li>
+<li><a href="https://www.gtainside.com/sanandreas/mods/modifications/119340-welcome-las-venturas-sign-remastered-final">Welcome Las Venturas Sign Remastered Final</a></li>
+<li><a href="https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/gtasa">Widescreen Fix</a></li>
+<li><a href="https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/">Wind Farm</a></li>
+<li><a href="https://github.com/ThirteenAG/III.VC.SA.WindowedMode">Windowed Mode</a></li>
+</ul>
 
 </details>
 
