@@ -161,6 +161,11 @@
 Download the mod pack here:
 ## [ArmanDreas Mod Paq](https://mega.nz/file/oBEVnSbZ#QLS0UZ2BPM4SWNWpRQIBo5I5hlPlFxYArhqiBYDO9Pw)
 
+## Tweaking and personalising the mod pack
+**1.** *If you want to be able to be able change camera view, go to the* **modloader** *folder of the game root, open* **DefinitiveCamera**, *open* **DefinitiveCamera.ini**, *then disable change the* **enabled** *parametres of* **[DisableOnFootCameras]** and **[DisableVehicleCameras]** *to* **0**.
+<img width="615" height="307" alt="image" src="https://github.com/user-attachments/assets/7459b9e4-195d-4c2a-b05e-b97ff192f187" />
+
+
 ## A few more notes
 
 I'll update this along the way. Right now the game is pretty stable, I've played through the game a bit and it hasn't crashed for me. Of course, I'll try to complete this game 100%.
