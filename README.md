@@ -55,6 +55,7 @@
 <li><a href="https://modsfire.com/JDGIrCH6vmO329M">Character Redesigns</a></li>
 <li><a href="https://sharemods.com/0udlwk6nwdqm/AuthenticClothingPackV2.zip.html">Authentic Clothing Pack v2</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/209878-commercial-mod.html">Commercial Mod</a></li>
+<li><a href="https://www.moddb.com/mods/more-trees-in-san-andreas-reloaded/downloads/more-forests-in-san-andreas-reloaded-v31-lod-hotfix">More Trees in San Andreas Reloaded</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/201351-cops-bulletproof.html">Cops Bulletproof</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/120904-cops-driveby-police-shoot-from-cars.html">Cops DriveBy</a></li>
 <li><a href="https://www.mixmods.com.br/2022/09/crashinfo/">CrashInfo</a></li>
@@ -182,17 +183,22 @@
 ## The mod pack
 
 Download the mod pack here:
-## [ArmanDreas Mod Paq](https://drive.google.com/file/d/1jO8SMzEYSpLEq2H44QhQIPlXc-W6oeqD/view?usp=sharing)
+## [ArmanDreas Mod Paq](https://drive.google.com/file/d/1HQdBw1xecmew-j3HsN6WpB74HbBT1mdV/view?usp=sharing)
 
-## Known issues
-### Can't change camera view
-*If you want to be able to be able change camera view, go to the* **modloader** *folder of the game root, open* **DefinitiveCamera**, *open* **DefinitiveCamera.ini**, *then disable change the* **enabled** *parametres of* **[DisableOnFootCameras]** and **[DisableVehicleCameras]** *to* **0**.
-<img width="615" height="307" alt="image" src="https://github.com/user-attachments/assets/7459b9e4-195d-4c2a-b05e-b97ff192f187" />
+## Changelog
 
-### Can't enter some interiors on a mission
-*Remove or delete* **Enterable Hidden Interiors** *in the* **modloader** folder.
+<details>
+<summary>Click to expand</summary>
 
+### **1.1**
+*Removed Enterable Hidden Interiors due to mission softlocks;*  
+*Added LS Downtown Night Windows;*  
+*Added The Holster on the Cops;*  
+*Added More Trees in San Andreas Reloaded;*  
+*Added Rattlesnake;*  
+*Optimised the game further.*  
 
+</details>
 
 ## A few more notes
 
