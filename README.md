@@ -2,24 +2,23 @@
 <table>
   <tr>
     <td width="50%">
-      <img width="2560" height="1440" alt="gta_sa_mm94EMur7o" src="https://github.com/user-attachments/assets/d0d04e78-45bc-44b1-bc69-9dbe5f926f02" />
+      <img width="2560" height="1440" alt="gta_sa_fg8TwajsH8" src="https://github.com/user-attachments/assets/e45c3aa3-9027-4ee3-bcba-59e1f86ba39e" />
     </td>
     <td width="50%">
-      <img width="2560" height="1440" alt="gta_sa_AafYGUpP08" src="https://github.com/user-attachments/assets/182ef0b0-8b29-4855-a7c2-23bdc5f4afdf" />
+      <img width="2560" height="1440" alt="gta_sa_oZSuHZGqdg" src="https://github.com/user-attachments/assets/0542311e-b17e-4d0d-ad23-53d1f0abe538" />
     </td>
   </tr>
 </table>
 <table>
   <tr>
     <td width="50%">
-      <img width="2560" height="1440" alt="gta_sa_6REbJPWi1z" src="https://github.com/user-attachments/assets/5dc2fce4-8549-4f55-8855-9e9a10546f05" />
+      <img width="2560" height="1440" alt="gta_sa_i7VVSnhAz9" src="https://github.com/user-attachments/assets/4b1578e7-418f-44d3-851d-819b8fb05183" />
     </td>
     <td width="50%">
-      <img width="2560" height="1440" alt="gta_sa_6f1v7oVWrJ" src="https://github.com/user-attachments/assets/87cf6435-175f-4cc0-bd39-49f45b3df641" />
+      <img width="2560" height="1440" alt="gta_sa_PSaWxmeo2g" src="https://github.com/user-attachments/assets/8e5c851f-f2b2-468c-8a6c-a8208a1cfcf3" />
     </td>
   </tr>
 </table>
-Photos taken with Deferred but Forward SkyGFX, my personal build.
 
 ## Thank you PoopooLaCaca, Retro Revised team and SanVive team for the inspiration ❤️
 
@@ -154,10 +153,16 @@ Photos taken with Deferred but Forward SkyGFX, my personal build.
 <summary>Click to expand</summary>
 
 <ul>
-<li>
-  <a href="discord.gg/UT4FVwWqxP">Deferred but Forward SkyGFX</a>
-  - <em>I personally play with it, however it is not as optimised</em>
-</li>
+  <li>
+    <a href="discord.gg/UT4FVwWqxP">Deferred but Forward SkyGFX</a>
+    - <em>A very advanced shader mod, but I don't play with it. I prefer the SkyGFX Extended graphics as of now.</em>
+    <br>
+    NOTE: Using it currently with Proper Streaming has issues with textures being compressed from up-close.
+  </li>
+  <li>
+    <a href="https://www.moddb.com/mods/more-trees-in-san-andreas-reloaded/downloads/more-forests-in-san-andreas-v30">More Forests in San Andreas</a>
+    - <em>I play with this mod. It's amazing, however it may impact your performance based on your specs. Overall, a great mod.</em>
+  </li>
 </ul>
 
 </details>
