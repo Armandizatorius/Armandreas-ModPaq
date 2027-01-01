@@ -182,9 +182,14 @@
 Download the mod pack here:
 ## [ArmanDreas Mod Paq](https://drive.google.com/file/d/1jO8SMzEYSpLEq2H44QhQIPlXc-W6oeqD/view?usp=sharing)
 
-## Tweaking and personalising the mod pack
-**1.** *If you want to be able to be able change camera view, go to the* **modloader** *folder of the game root, open* **DefinitiveCamera**, *open* **DefinitiveCamera.ini**, *then disable change the* **enabled** *parametres of* **[DisableOnFootCameras]** and **[DisableVehicleCameras]** *to* **0**.
+## Known issues
+"Can't change camera view"
+*If you want to be able to be able change camera view, go to the* **modloader** *folder of the game root, open* **DefinitiveCamera**, *open* **DefinitiveCamera.ini**, *then disable change the* **enabled** *parametres of* **[DisableOnFootCameras]** and **[DisableVehicleCameras]** *to* **0**.
 <img width="615" height="307" alt="image" src="https://github.com/user-attachments/assets/7459b9e4-195d-4c2a-b05e-b97ff192f187" />
+
+## Can't enter some interiors on a mission
+*Remove or delete* **Enterable Hidden Interiors** *in the* **modloader** folder.
+
 
 
 ## A few more notes
