@@ -62,7 +62,7 @@
 <li><a href="https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX">Project 2DFX</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/164439-real-skybox.html">Real Skybox</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/250083-definitive-camera.html">Definitive Camera</a></li>
-<li>ecg-mipmapped-particletxd — <em>Taken from "Deferred but Forward SkyGFX" download.</em></li>s
+<li>ecg-mipmapped-particletxd — <em>Taken from "Deferred but Forward SkyGFX" download.</em></li>
 <li><a href="https://libertycity.net/files/222241-enterable-hidden-interiors-repatched.html">Enterable Hidden Interiors Repatched</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/236673-faster-clothes-change-revised.html">Faster Clothes Change</a></li>
 <li><a href="https://www.fastman92.com/fastman92-limit-adjuster/">fastman92 limit adjuster</a></li>
