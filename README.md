@@ -19,6 +19,7 @@
     </td>
   </tr>
 </table>
+Photos taken with Deferred but Forward SkyGFX, my personal build.
 
 ## Thank you PoopooLaCaca, Retro Revised team and SanVive team for the inspiration ❤️
 
@@ -58,9 +59,11 @@
 <li><a href="https://libertycity.net/files/gta-san-andreas/201351-cops-bulletproof.html">Cops Bulletproof</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/120904-cops-driveby-police-shoot-from-cars.html">Cops DriveBy</a></li>
 <li><a href="https://www.mixmods.com.br/2022/09/crashinfo/">CrashInfo</a></li>
-<li><a href="https://www.patreon.com/stephitl/posts/deferred-but-174315676">Deferred but Forward SkyGFX</a></li>
+<li><a href="https://www.mixmods.com.br/2024/03/sa-skygfx/">SkyGFX Extended</a></li>
+<li><a href="https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX">Project 2DFX</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/164439-real-skybox.html">Real Skybox</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/250083-definitive-camera.html">Definitive Camera</a></li>
-<li>ecg-mipmapped-particletxd — <em>Taken from "Deferred but Forward SkyGFX" download.</em></li>
+<li>ecg-mipmapped-particletxd — <em>Taken from "Deferred but Forward SkyGFX" download.</em></li>s
 <li><a href="https://libertycity.net/files/222241-enterable-hidden-interiors-repatched.html">Enterable Hidden Interiors Repatched</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/236673-faster-clothes-change-revised.html">Faster Clothes Change</a></li>
 <li><a href="https://www.fastman92.com/fastman92-limit-adjuster/">fastman92 limit adjuster</a></li>
@@ -145,6 +148,20 @@
 
 </details>
 
+## Optional mods
+
+<details>
+<summary>Click to expand</summary>
+
+<ul>
+<li>
+  <a href="discord.gg/UT4FVwWqxP">Deferred but Forward SkyGFX</a>
+  - <em>I personally play with it, however it is not as optimised</em>
+</li>
+</ul>
+
+</details>
+
 ## Installation instructions
 
 **1.** *Download the* **mod pack** *using the link below;*
@@ -158,7 +175,7 @@
 ## The mod pack
 
 Download the mod pack here:
-## [ArmanDreas Mod Paq](https://mega.nz/file/VUkRkSDa#InGPn_v-fbZDdNfNeHgDSXzOmI4HnyiSe1iDY2Cf3Dw)
+## [ArmanDreas Mod Paq](https://drive.google.com/file/d/1jO8SMzEYSpLEq2H44QhQIPlXc-W6oeqD/view?usp=sharing)
 
 ## Tweaking and personalising the mod pack
 **1.** *If you want to be able to be able change camera view, go to the* **modloader** *folder of the game root, open* **DefinitiveCamera**, *open* **DefinitiveCamera.ini**, *then disable change the* **enabled** *parametres of* **[DisableOnFootCameras]** and **[DisableVehicleCameras]** *to* **0**.
