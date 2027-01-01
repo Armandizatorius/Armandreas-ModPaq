@@ -62,6 +62,7 @@
 <li><a href="https://github.com/ThirteenAG/III.VC.SA.IV.Project2DFX">Project 2DFX</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/164439-real-skybox.html">Real Skybox</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/250083-definitive-camera.html">Definitive Camera</a></li>
+<li><a href="https://www.gtainside.com/sanandreas/mods/modifications/201414-ls-downtown-night-windows">LS Downtown Night Windows</a></li>
 <li>ecg-mipmapped-particletxd — <em>Taken from "Deferred but Forward SkyGFX" download.</em></li>
 <li><a href="https://libertycity.net/files/222241-enterable-hidden-interiors-repatched.html">Enterable Hidden Interiors Repatched</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/236673-faster-clothes-change-revised.html">Faster Clothes Change</a></li>
@@ -123,6 +124,7 @@
 <li><a href="https://www.nexusmods.com/gtasanandreas/mods/3128?tab=description">SleekMovement</a></li>
 <li><a href="https://libertycity.net/files/gta-san-andreas/235058-smart-health-regeneration.html">Smart Health Regeneration</a></li>
 <li><a href="https://www.mixmods.com.br/2026/06/soundize/">Soundize</a></li>
+<li><a href="https://libertycity.net/files/gta-san-andreas/200697-tweakssa-v190.html">TweaksSA</a></li>
 <li>Soundize Ambient Sounds — <em>Taken from "Soundize" download.</em></li>
 <li><a href="https://www.mixmods.com.br/2018/01/spread-fix-corrigir-espalhamento-dos-tiros/">Spread Fix</a></li>
 <li><a href="https://www.mixmods.com.br/2022/02/sa-sprint-everywhere-correr-em-interiores/">Sprint Everywhere</a></li>
