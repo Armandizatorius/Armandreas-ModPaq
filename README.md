@@ -146,6 +146,7 @@
 <li><a href="https://github.com/ThirteenAG/WidescreenFixesPack/releases/tag/gtasa">Widescreen Fix</a></li>
 <li><a href="https://www.mixmods.com.br/2022/09/sa-wind-farm-mod-cata-ventos-eolicos/">Wind Farm</a></li>
 <li><a href="https://github.com/ThirteenAG/III.VC.SA.WindowedMode">Windowed Mode</a></li>
+<li><a href="https://forum.mixmods.com.br/f22-graficos-interface/t8340-sa-configuracoes-para-um-grafico-excelente">Real Skybox KaiQ</a></li>
 </ul>
 
 </details>
@@ -162,11 +163,6 @@
     <br>
     NOTE: Using it currently with Proper Streaming has issues with textures being compressed from up-close.
   </li>
-  <li>
-    <a href="https://www.moddb.com/mods/more-trees-in-san-andreas-reloaded/downloads/more-forests-in-san-andreas-v30">More Forests in San Andreas</a>
-    - <em>I play with this mod. It's amazing, however it may impact your performance based on your specs. Overall, a great mod.</em>
-  </li>
-</ul>
 
 </details>
 
@@ -183,7 +179,7 @@
 ## The mod pack
 
 Download the mod pack here:
-## [ArmanDreas Mod Paq](https://drive.google.com/file/d/1HQdBw1xecmew-j3HsN6WpB74HbBT1mdV/view?usp=sharing)
+## [ArmanDreas Mod Paq](https://drive.google.com/file/d/1_oktOVIeeL7504fa5YXtS5yWWc1OrSta/view?usp=sharing)
 
 ## Changelog
 
@@ -196,7 +192,13 @@ Download the mod pack here:
 *Added The Holster on the Cops;*  
 *Added More Trees in San Andreas Reloaded;*  
 *Added Rattlesnake;*  
-*Optimised the game further.*  
+*Optimised the game further.*
+---
+### **1.2**
+*Fixed a bug in the "Are You Going to San Fierro?" mission where you keep reloading the flamethrower;*  
+*Replaced Real Skybox with KaiQ's Real Skybox;*
+*Replaced Weapon Details (Standard) with Weapon Details (Light) for compatibility with other mods;*
+*Added Improved Default Armory.*
 
 </details>
 
@@ -204,3 +206,8 @@ Download the mod pack here:
 
 I'll update this along the way. Right now the game is pretty stable, I've played through the game a bit and it hasn't crashed for me. Of course, I'll try to complete this game 100%.
 My main goal is to update existing mods, and be able to finish the game 100% with these mods installed. Enjoy!
+
+## My Youtube Channel / Content
+https://www.youtube.com/@simplyarmandas
+
+
